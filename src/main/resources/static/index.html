@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinBridge Control</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="background-glow background-glow-left"></div>
+<div class="background-glow background-glow-right"></div>
+<main class="shell">
+    <section class="hero card">
+        <div class="hero-copy">
+            <p class="eyebrow">1단계 우선 구축</p>
+            <h1>보험사 금융 IT 인터페이스 통합관리시스템</h1>
+            <p class="hero-text">
+                내부 핵심 시스템과 외부 기관 인터페이스를 단일 화면에서 등록, 설정, 실행, 모니터링, 재처리할 수 있는
+                운영 중심 웹앱 프로토타입입니다.
+            </p>
+            <div class="hero-actions">
+                <a class="button primary" href="#interfaces">인터페이스 현황 보기</a>
+                <a class="button secondary" href="#protocols">대상 프로토콜 이해하기</a>
+            </div>
+        </div>
+        <div class="hero-panel">
+            <div class="mini-stat">
+                <span>현재 단계</span>
+                <strong>1번 완성 중심</strong>
+            </div>
+            <div class="mini-stat">
+                <span>확장 방향</span>
+                <strong>3번 세무파트 연계</strong>
+            </div>
+            <div class="mini-stat">
+                <span>시연 형식</span>
+                <strong>Mock API 기반 운영 대시보드</strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="kpi-grid" id="kpis"></section>
+
+    <section class="card section" id="interfaces">
+        <div class="section-header">
+            <div>
+                <p class="eyebrow">운영 대시보드</p>
+                <h2>인터페이스 통합 현황</h2>
+            </div>
+            <div class="legend">
+                <span class="legend-item running">정상</span>
+                <span class="legend-item warning">주의</span>
+                <span class="legend-item failed">장애</span>
+                <span class="legend-item paused">중지</span>
+            </div>
+        </div>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                <tr>
+                    <th>인터페이스</th>
+                    <th>내부 시스템</th>
+                    <th>외부 대상</th>
+                    <th>프로토콜</th>
+                    <th>상태</th>
+                    <th>성공률</th>
+                    <th>평균 지연</th>
+                    <th>최근 실행</th>
+                </tr>
+                </thead>
+                <tbody id="interface-table"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="section-two-col">
+        <section class="card section" id="protocols">
+            <div class="section-header">
+                <div>
+                    <p class="eyebrow">개념 정리</p>
+                    <h2>대상 프로토콜이란?</h2>
+                </div>
+            </div>
+            <p class="section-text">
+                대상 프로토콜은 이 통합관리시스템이 관리해야 하는 인터페이스의 통신 방식 또는 연계 방식 종류를 뜻합니다.
+                즉, 어떤 시스템이 어떤 규칙으로 데이터를 주고받는지를 분류한 목록입니다.
+            </p>
+            <div class="protocol-list" id="protocol-list"></div>
+        </section>
+
+        <section class="card section" id="roadmap">
+            <div class="section-header">
+                <div>
+                    <p class="eyebrow">확장 전략</p>
+                    <h2>3번 세무파트 연계 준비</h2>
+                </div>
+            </div>
+            <div class="roadmap-list" id="roadmap-list"></div>
+        </section>
+    </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
